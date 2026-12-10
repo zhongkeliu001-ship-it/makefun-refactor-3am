@@ -3,6 +3,12 @@
 One sentence, in the voice of an AI agent that just refactored a module
 nobody asked it to touch, at 3 a.m., with total confidence and no memory
 of why any of it made sense.
+
+What this little program does: it holds one fixed one-line entry and
+drops it into a plain text file, nothing more. The joke lives entirely
+in that single sentence — a late-night rewrite, proudly finished and
+instantly unexplained — so the code stays deliberately boring while
+the message does all the talking.
 """
 
 import os
